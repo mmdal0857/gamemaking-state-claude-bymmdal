@@ -1,0 +1,10 @@
+# 개인 설정
+*.env
+*.local
+.DS_Store
+
+# 개인화 메모리 (설치 후 생성)
+memory/personal/
+
+# 심링크 대상 (설치 후 생성)
+.installed
